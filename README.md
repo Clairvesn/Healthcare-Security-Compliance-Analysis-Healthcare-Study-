@@ -78,7 +78,16 @@ The analysis examines credential misuse, security monitoring weaknesses, risk ma
 
 ## Project Deliverables
 
-The accompanying HIPAA Security Analysis report provides detailed research, case study analysis, findings, recommendations, and references.
+| Deliverable | Description |
+|---|---|
+| [HIPAA Security Analysis Report (Word)](./CLapointe%20-%20A4.docx) | Detailed regulatory research, case study, findings and recommendations. |
+| [Project overview](./README.md) | Scope, findings, recommendations and skills demonstrated. |
+
+The original report is preserved with its existing filename and attribution.
+
+## Related GRC Project
+
+[PCI DSS – IT Security Audit & Compliance](https://github.com/Clairvesn/PCI-DSS-IT-Security-Audit-Compliance) · [Professional profile](https://github.com/Clairvesn)
 
 ## Disclaimer
 
